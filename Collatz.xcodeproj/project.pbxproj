@@ -1,0 +1,266 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		464D91628E1B4C45BFBAAC91 /* main.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = main.swift;
+			sourceTree = "<group>";
+		};
+		609A3C8D68FF47A7B70059AC /* Collatz.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Collatz.swift;
+			sourceTree = "<group>";
+		};
+		5F55249379F0453E93BC682D /* SearchCheckpoint.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SearchCheckpoint.swift;
+			sourceTree = "<group>";
+		};
+		5289FF10EB054A668ADBCBA5 /* Kakutani.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Kakutani.swift;
+			sourceTree = "<group>";
+		};
+		7025E9427940484696F5A418 /* CollatzTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CollatzTests.swift;
+			sourceTree = "<group>";
+		};
+		457DC2EA94EB4250AC3515A6 /* README.md */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = net.daringfireball.markdown;
+			path = README.md;
+			sourceTree = "<group>";
+		};
+		59316DB1365B4572B98A43A2 /* Collatz sources */ = {
+			isa = PBXGroup;
+			children = (464D91628E1B4C45BFBAAC91 /* main.swift */, 609A3C8D68FF47A7B70059AC /* Collatz.swift */, 5F55249379F0453E93BC682D /* SearchCheckpoint.swift */, 5289FF10EB054A668ADBCBA5 /* Kakutani.swift */);
+			path = Collatz;
+			sourceTree = "<group>";
+		};
+		A436D9B77AB340E1ACC79573 /* Tests */ = {
+			isa = PBXGroup;
+			children = (7025E9427940484696F5A418 /* CollatzTests.swift */);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		8C970839E06041F2842DC451 /* Products */ = {
+			isa = PBXGroup;
+			name = Products;
+			children = (0E93977A01C84490A8DD60ED /* Collatz binary */, 4BDCEC352FFC4FE59BFDE533 /* CollatzTests.xctest */);
+			sourceTree = "<group>";
+		};
+		CCFFBA3B1ED541A4A01FD807 /* Root */ = {
+			isa = PBXGroup;
+			children = (59316DB1365B4572B98A43A2 /* Collatz sources */, A436D9B77AB340E1ACC79573 /* Tests */, 457DC2EA94EB4250AC3515A6 /* README.md */, 8C970839E06041F2842DC451 /* Products */);
+			sourceTree = "<group>";
+		};
+		BF835E9B3C96499A86DDABDA /* Project Debug */ = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+		};
+		82DEDB54AC8F473CA7B26202 /* Project Release */ = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+		};
+		E1468407E4BD47528D541AB9 /* Project settings */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (BF835E9B3C96499A86DDABDA /* Project Debug */, 82DEDB54AC8F473CA7B26202 /* Project Release */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0E93977A01C84490A8DD60ED /* Collatz binary */ = {
+			isa = PBXFileReference;
+			explicitFileType = "compiled.mach-o.executable";
+			includeInIndex = 0;
+			path = Collatz;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		7FC9F923BECD4A4988F7AA96 /* Collatz.swift in Collatz */ = {
+			isa = PBXBuildFile;
+			fileRef = 609A3C8D68FF47A7B70059AC /* Collatz.swift */;
+		};
+		3CCE7AF28BA348C2924A1913 /* SearchCheckpoint.swift in Collatz */ = {
+			isa = PBXBuildFile;
+			fileRef = 5F55249379F0453E93BC682D /* SearchCheckpoint.swift */;
+		};
+		566481AFB7D2413D8800C7F3 /* Kakutani.swift in Collatz */ = {
+			isa = PBXBuildFile;
+			fileRef = 5289FF10EB054A668ADBCBA5 /* Kakutani.swift */;
+		};
+		E144CD76D61745429B67D7DA /* main.swift in Collatz */ = {
+			isa = PBXBuildFile;
+			fileRef = 464D91628E1B4C45BFBAAC91 /* main.swift */;
+		};
+		CCA930493EA24F848427BD74 /* Collatz Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (7FC9F923BECD4A4988F7AA96 /* Collatz.swift in Collatz */, 3CCE7AF28BA348C2924A1913 /* SearchCheckpoint.swift in Collatz */, 566481AFB7D2413D8800C7F3 /* Kakutani.swift in Collatz */, E144CD76D61745429B67D7DA /* main.swift in Collatz */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6018F5A0E24E4AFBBB30CC09 /* Collatz Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB71F1857B2A4E56AF21F3BA /* Collatz Debug */ = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				INSTALL_PATH = "/usr/local/bin";
+				PRODUCT_BUNDLE_IDENTIFIER = com.joachimneumann.Collatz;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+		};
+		5D52F1B5646D434283BFCFED /* Collatz Release */ = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				INSTALL_PATH = "/usr/local/bin";
+				PRODUCT_BUNDLE_IDENTIFIER = com.joachimneumann.Collatz;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+		};
+		28A5B1CB7AE54908A7DDF174 /* Collatz settings */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (AB71F1857B2A4E56AF21F3BA /* Collatz Debug */, 5D52F1B5646D434283BFCFED /* Collatz Release */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		79F35744356A49BF9D0B2A1C /* Collatz */ = {
+			isa = PBXNativeTarget;
+			name = Collatz;
+			productName = Collatz;
+			buildConfigurationList = 28A5B1CB7AE54908A7DDF174 /* Collatz settings */;
+			buildPhases = (CCA930493EA24F848427BD74 /* Collatz Sources */, 6018F5A0E24E4AFBBB30CC09 /* Collatz Frameworks */);
+			buildRules = ();
+			dependencies = ();
+			productReference = 0E93977A01C84490A8DD60ED /* Collatz binary */;
+			productType = "com.apple.product-type.tool";
+		};
+		4BDCEC352FFC4FE59BFDE533 /* CollatzTests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = CollatzTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		493F679587B543DC933509A9 /* Collatz.swift in CollatzTests */ = {
+			isa = PBXBuildFile;
+			fileRef = 609A3C8D68FF47A7B70059AC /* Collatz.swift */;
+		};
+		105CC65B36A6402D98E17189 /* SearchCheckpoint.swift in CollatzTests */ = {
+			isa = PBXBuildFile;
+			fileRef = 5F55249379F0453E93BC682D /* SearchCheckpoint.swift */;
+		};
+		6D8493458D654AA2AB5CE1D6 /* Kakutani.swift in CollatzTests */ = {
+			isa = PBXBuildFile;
+			fileRef = 5289FF10EB054A668ADBCBA5 /* Kakutani.swift */;
+		};
+		8DCC443BF8A347D68C1E95BF /* CollatzTests.swift in CollatzTests */ = {
+			isa = PBXBuildFile;
+			fileRef = 7025E9427940484696F5A418 /* CollatzTests.swift */;
+		};
+		E0491C7366F84F51BB52A1CD /* CollatzTests Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (493F679587B543DC933509A9 /* Collatz.swift in CollatzTests */, 105CC65B36A6402D98E17189 /* SearchCheckpoint.swift in CollatzTests */, 6D8493458D654AA2AB5CE1D6 /* Kakutani.swift in CollatzTests */, 8DCC443BF8A347D68C1E95BF /* CollatzTests.swift in CollatzTests */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		62CA586669844926B0D7DF4F /* CollatzTests Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C965B4AD44984DC08C89CC2B /* CollatzTests Debug */ = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @loader_path/../Frameworks @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.joachimneumann.CollatzTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+		};
+		2363E10238524507B500833B /* CollatzTests Release */ = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @loader_path/../Frameworks @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.joachimneumann.CollatzTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+		};
+		920EDB5E03534FA1960E49BD /* CollatzTests settings */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (C965B4AD44984DC08C89CC2B /* CollatzTests Debug */, 2363E10238524507B500833B /* CollatzTests Release */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0834A0D7CD9248AE92C54069 /* CollatzTests */ = {
+			isa = PBXNativeTarget;
+			name = CollatzTests;
+			productName = CollatzTests;
+			buildConfigurationList = 920EDB5E03534FA1960E49BD /* CollatzTests settings */;
+			buildPhases = (E0491C7366F84F51BB52A1CD /* CollatzTests Sources */, 62CA586669844926B0D7DF4F /* CollatzTests Frameworks */);
+			buildRules = ();
+			dependencies = ();
+			productReference = 4BDCEC352FFC4FE59BFDE533 /* CollatzTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BA2BE3F0BD3C4F26A8C56103 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2720;};
+			buildConfigurationList = E1468407E4BD47528D541AB9 /* Project settings */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = CCFFBA3B1ED541A4A01FD807 /* Root */;
+			productRefGroup = 8C970839E06041F2842DC451 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (79F35744356A49BF9D0B2A1C /* Collatz */, 0834A0D7CD9248AE92C54069 /* CollatzTests */);
+		};
+	};
+	rootObject = BA2BE3F0BD3C4F26A8C56103 /* Project object */;
+}
